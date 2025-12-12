@@ -1,0 +1,40 @@
+:root{
+  --bg:#f4f6f8; --card:#fff; --muted:#6b7280; --accent:#4f46e5;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;font-family:Inter,system-ui,Segoe UI,Arial;
+  background:var(--bg);color:#111;
+}
+.wrap{
+  max-width:820px;margin:28px auto;padding:20px;
+}
+header{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}
+h1{margin:0;font-size:24px}
+.controls{display:flex;gap:8px;align-items:center}
+.controls input{padding:8px 10px;border-radius:8px;border:1px solid #e5e7eb}
+.controls button{padding:8px;border-radius:8px;border:1px solid #e5e7eb;background:white;cursor:pointer}
+
+.form-card{background:var(--card);padding:14px;border-radius:10px;box-shadow:0 4px 18px rgba(15,23,42,0.06);margin-bottom:14px}
+#todoForm input,#todoForm textarea,#todoForm select{width:100%;padding:10px;margin-bottom:10px;border-radius:8px;border:1px solid #e6e9ee;background:#fcfcfd}
+#todoForm textarea{min-height:72px;resize:vertical}
+.row{display:flex;gap:10px}
+.row select,.row input{flex:1}
+
+.actions{display:flex;gap:8px;justify-content:flex-end}
+button#submitBtn{background:var(--accent);color:white;border:none;padding:10px 14px;border-radius:8px;cursor:pointer}
+button.hidden{display:none}
+
+.tasks{margin-top:8px;display:flex;flex-direction:column;gap:10px}
+.task{background:var(--card);padding:12px;border-radius:10px;border:1px solid #e6e9ee;display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+.task .left{flex:1}
+.task h3{margin:0 0 6px 0;font-size:16px}
+.meta{font-size:13px;color:var(--muted);display:flex;gap:12px;flex-wrap:wrap}
+.task .right{display:flex;flex-direction:column;gap:6px;align-items:flex-end}
+.task button{padding:6px 9px;border-radius:8px;border:1px solid #e6e9ee;background:white;cursor:pointer}
+.complete-badge{padding:6px;border-radius:999px;font-size:12px;border:1px solid #d1fae5;background:#ecfdf5;color:#065f46}
+
+.task.completed{opacity:0.65;text-decoration:line-through}
+
+footer{text-align:center;margin-top:18px;color:var(--muted);font-size:13px}
+@media (max-width:600px){.row{flex-direction:column}}

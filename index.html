@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>To-Do App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <h1>To-Do App</h1>
+      <div class="controls">
+        <input id="search" type="text" placeholder="Search tasks..." />
+        <button id="refreshBtn" title="Reload tasks">⟳</button>
+      </div>
+    </header>
+
+    <section class="form-card">
+      <form id="todoForm">
+        <input id="title" placeholder="Title" required />
+        <textarea id="description" placeholder="Description"></textarea>
+
+        <div class="row">
+          <select id="category">
+            <option value="personal">Personal</option>
+            <option value="work">Work</option>
+            <option value="study">Study</option>
+            <option value="other">Other</option>
+          </select>
+
+          <input id="dueDate" type="date" />
+        </div>
+
+        <div class="actions">
+          <button type="submit" id="submitBtn">Add Task</button>
+          <button type="button" id="cancelEdit" class="hidden">Cancel Edit</button>
+        </div>
+      </form>
+    </section>
+
+    <section id="taskList" class="tasks"></section>
+
+    <footer>
+      <small>Backend: JSON Server — <code>GET/POST/PATCH/DELETE /todos</code></small>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
